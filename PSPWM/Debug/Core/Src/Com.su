@@ -1,0 +1,6 @@
+../Core/Src/Com.c:40:6:RingBuffer	32	static
+../Core/Src/Com.c:71:6:getDataFromBuffer	32	static
+../Core/Src/Com.c:152:6:ComDo	16	static
+../Core/Src/Com.c:219:6:stringToUpper	24	static
+../Core/Src/Com.c:229:9:MsgParse	16	static
+../Core/Src/Com.c:252:6:WritetoSTT	72	static
